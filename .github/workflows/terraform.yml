@@ -19,6 +19,8 @@ jobs:
         run: terraform validate
       - uses: terraform-linters/setup-tflint@v4
       - name: TFLint
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           tflint --init
           tflint --recursive
