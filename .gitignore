@@ -1,0 +1,23 @@
+# Secrets and keys - never commit these
+*.pem
+*.ppk
+*.key
+.env
+.env.*
+*.tfvars
+*.tfvars.json
+!example.tfvars
+# Terraform state and cache
+*.tfstate
+*.tfstate.*
+.terraform/
+crash.log
+override.tf
+override.tf.json
+# Screenshots and coursework exports (may show account names, IPs, IDs)
+screenshots/
+*.docx
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
